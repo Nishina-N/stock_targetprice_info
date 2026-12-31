@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-31T03:21:44Z",
-  "total": 41035,
+  "updated_at": "2026-12-31T11:52:43Z",
+  "total": 41036,
   "records": [
+    {
+      "transactionDate": "2026-12-31",
+      "filingDate": "2026-12-31",
+      "ticker": "HTHT",
+      "company": "H World Group Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Lodging",
+      "insiderName": "JI QI",
+      "role": "Executive Chairman",
+      "transactionType": "M-Exempt",
+      "transactionLabel": "Option",
+      "shares": 3218180.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "sharesOwned": 25745440.0,
+      "formType": "4",
+      "link": "https://www.sec.gov/Archives/edgar/data/1483994/000110465926141810/0001104659-26-141810-index.htm"
+    },
     {
       "transactionDate": "2026-12-30",
       "filingDate": "2026-12-30",
